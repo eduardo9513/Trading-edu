@@ -1,0 +1,10 @@
+# Ocultar variables de entorno y claves
+.env
+
+# Ignorar carpetas de entornos virtuales de Python
+venv/
+env/
+
+# Ignorar archivos temporales de Python
+__pycache__/
+*.pyc

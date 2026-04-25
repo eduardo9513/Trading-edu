@@ -1,0 +1,31 @@
+VERIFICACIÓN FINAL EN ESTE ENTORNO
+=================================
+
+1) Sintaxis / imports
+- python -m compileall app  -> OK
+- build_orchestrator() -> OK
+- monitor_open_positions() -> OK
+
+2) Replay validado aquí
+- Se ejecutó run_replay_simulation('2025-01-01','2025-01-03') -> OK
+- Resultado en este entorno: datos sintéticos, porque aquí no está instalado yfinance ni hay datos reales descargables.
+- El replay ya selecciona 1h automáticamente para periodos históricos viejos, evitando el problema original de Yahoo con 15m fuera de 60 días.
+
+3) Flujo Alpaca validado offline
+- Entrada simulada offline -> OK
+- Monitoreo de posición abierta -> OK
+- Cierre por target -> OK
+- Registro de closed trade con status/pnl/rr_real -> OK
+- get_account_state() leyendo PnL del día -> OK
+
+4) No validado en este entorno
+- Conexión real a Alpaca Paper
+- Envío real a Telegram
+- Descarga real de Yahoo Finance
+
+IMPORTANTE
+==========
+En tu PC, con tu .env real y dependencias instaladas, debes probar:
+- python -m app.replay.replay_engine
+- python -c "from app.main import build_orchestrator; o,_=build_orchestrator(); print(o.monitor_open_positions())"
+- python -c "from app.main import build_orchestrator; o,_=build_orchestrator(); print(o.run_for_symbol('AAPL','stock'))"

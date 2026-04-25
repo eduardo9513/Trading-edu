@@ -1,0 +1,46 @@
+assets:
+  # --- ETFs (Índices Principales) ---
+  - symbol: SPY
+    asset_type: etf
+  - symbol: QQQ
+    asset_type: etf
+  - symbol: IWM
+    asset_type: etf
+  - symbol: DIA
+    asset_type: etf
+
+  # --- Acciones (Watchlist de tu foto) ---
+  - symbol: AAPL
+    asset_type: stock
+  - symbol: AMZN
+    asset_type: stock
+  - symbol: META
+    asset_type: stock
+  - symbol: MSFT
+    asset_type: stock
+  - symbol: NFLX
+    asset_type: stock
+  - symbol: NVDA
+    asset_type: stock
+  - symbol: TSLA
+    asset_type: stock
+  - symbol: BA
+    asset_type: stock
+
+  # --- Forex (Pares Mayores) ---
+  - symbol: EURUSD=X
+    asset_type: forex
+  - symbol: GBPUSD=X
+    asset_type: forex
+  - symbol: USDJPY=X
+    asset_type: forex
+  - symbol: AUDUSD=X
+    asset_type: forex
+
+  # --- Materias Primas (Commodities) ---
+  - symbol: GC=F  # Oro (Gold Futures)
+    asset_type: commodity
+  - symbol: SI=F  # Plata (Silver Futures)
+    asset_type: commodity
+  - symbol: CL=F  # Petróleo (Crude Oil Futures)
+    asset_type: commodity

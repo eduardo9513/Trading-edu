@@ -1,0 +1,71 @@
+{
+  "open_trades": {
+    "DIA": {
+      "symbol": "DIA",
+      "asset_type": "etf",
+      "strategy": "ema40_pullback_1h",
+      "action": "buy_call",
+      "position_side": "long",
+      "broker_side": "buy",
+      "qty": 20,
+      "entry_price": 492.03,
+      "stop": 490.6132685444999,
+      "target_1": 494.5426531040627,
+      "target_2": 496.25108117343785,
+      "rr_expected": 1.88,
+      "entry_order_id": "362ab27a-4d68-4147-85e4-5a6d974513d1",
+      "entry_time": "2026-04-24T19:01:01.283487+00:00",
+      "entry_broker_status": "orderstatus.filled",
+      "signal_snapshot": {
+        "symbol": "DIA",
+        "asset_type": "etf",
+        "selected_strategy": "ema40_pullback_1h",
+        "action": "buy_call",
+        "decision": "enter_now",
+        "entry": 491.980011,
+        "stop": 490.6132685444999,
+        "target_1": 494.5426531040627,
+        "target_2": 496.25108117343785,
+        "rr": 1.88,
+        "size_pct": 0.005,
+        "confidence": 0.88,
+        "regime": "pullback_in_bull"
+      },
+      "entry_filled_qty": 20.0
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "asset_type": "stock",
+      "strategy": "macd_momentum",
+      "action": "buy_call",
+      "position_side": "long",
+      "broker_side": "buy",
+      "qty": 20,
+      "entry_price": 422.69,
+      "stop": 419.0971192953555,
+      "target_1": 427.7793385569667,
+      "target_2": 431.25222626161116,
+      "rr_expected": 1.5,
+      "entry_order_id": "7a8c61f8-3571-4af1-ac34-995118b79251",
+      "entry_time": "2026-04-24T19:01:44.304778+00:00",
+      "entry_broker_status": "orderstatus.filled",
+      "signal_snapshot": {
+        "symbol": "MSFT",
+        "asset_type": "stock",
+        "selected_strategy": "macd_momentum",
+        "action": "buy_call",
+        "decision": "enter_now",
+        "entry": 422.570007,
+        "stop": 419.0971192953555,
+        "target_1": 427.7793385569667,
+        "target_2": 431.25222626161116,
+        "rr": 1.5,
+        "size_pct": 0.005,
+        "confidence": 0.7875,
+        "regime": "trend_bull_clean"
+      },
+      "entry_filled_qty": 20.0
+    }
+  },
+  "updated_at": "2026-04-24T19:01:44.304800+00:00"
+}

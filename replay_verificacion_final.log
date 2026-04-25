@@ -1,0 +1,68 @@
+
+🔄 INICIANDO LABORATORIO: Múltiples Activos (2025-01-01 al 2025-01-31)
+
+[📥] Descargando base de datos histórica (2025-01-01 al 2025-01-31)...
+  └ ⚠️ SPY: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ QQQ: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ IWM: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ DIA: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ AAPL: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ AMZN: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ META: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ MSFT: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ NFLX: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ NVDA: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ TSLA: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ BA: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ EURUSD=X: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ GBPUSD=X: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ USDJPY=X: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ AUDUSD=X: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ GC=F: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ SI=F: usando datos sintéticos de respaldo (2976 velas).
+  └ ⚠️ CL=F: usando datos sintéticos de respaldo (2976 velas).
+   [⏳] Analizando mercado el 2025-01-01
+   [⏳] Analizando mercado el 2025-01-02
+   [⏳] Analizando mercado el 2025-01-03
+   [⏳] Analizando mercado el 2025-01-06
+   [⏳] Analizando mercado el 2025-01-07
+   [⏳] Analizando mercado el 2025-01-08
+   [⏳] Analizando mercado el 2025-01-09
+   [⏳] Analizando mercado el 2025-01-10
+   [⏳] Analizando mercado el 2025-01-13
+   [⏳] Analizando mercado el 2025-01-14
+   [⏳] Analizando mercado el 2025-01-15
+   [⏳] Analizando mercado el 2025-01-16
+   [⏳] Analizando mercado el 2025-01-17
+   [⏳] Analizando mercado el 2025-01-20
+   [⏳] Analizando mercado el 2025-01-21
+   [⏳] Analizando mercado el 2025-01-22
+   [⏳] Analizando mercado el 2025-01-23
+   [⏳] Analizando mercado el 2025-01-24
+   [⏳] Analizando mercado el 2025-01-27
+   [⏳] Analizando mercado el 2025-01-28
+   [⏳] Analizando mercado el 2025-01-29
+   [⏳] Analizando mercado el 2025-01-30
+   [⏳] Analizando mercado el 2025-01-31
+
+🏁 SIMULACIÓN DE 23 DÍAS COMPLETADA.
+
+[📊] Calculando estadísticas globales...
+
+==================================================
+📩 NOTIFICACIÓN TELEGRAM (simulada por falta de credenciales)
+--------------------------------------------------
+📊 🏁 SIMULACIÓN TERMINADA
+--------------------
+📅 Simulador: 2025-01-01 a 2025-01-31
+🎯 Operaciones Totales: 3
+✅ Wins: 0 | ❌ Losses: 3 | ⚪ Breakeven: 0
+📈 Win rate real: 0.0%
+💵 PnL neto (precio): -2.82
+📐 RR promedio real: -1.00
+
+🏆 Rendimiento por estrategia:
+• gap_floor_break_put: WR 0.0% (0/3) | L 3 | BE 0 | PnL -2.82 | RR -1.00
+==================================================
+
+ [📨] Reporte de simulación enviado.

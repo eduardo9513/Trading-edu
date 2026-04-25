@@ -1,0 +1,13 @@
+pandas
+pyyaml
+python-dotenv
+requests
+pytz
+apscheduler
+yfinance
+alpaca-py
+google-genai
+sentence-transformers  # optional para memoria avanzada
+faiss-cpu  # opcional para memoria avanzada
+scikit-learn  # requerido por memoria avanzada
+numpy

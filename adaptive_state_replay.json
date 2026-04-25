@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updated_at": null,
+  "closed_trades": 0,
+  "by_strategy": {},
+  "by_asset": {},
+  "by_hour": {},
+  "by_strategy_asset": {},
+  "by_strategy_hour": {}
+}
